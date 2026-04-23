@@ -1,0 +1,35 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/SyncForge.AppHost/SyncForge.AppHost.csproj" />
+    <Project Path="src/SyncForge.ServiceDefaults/SyncForge.ServiceDefaults.csproj" />
+  </Folder>
+  <Folder Name="/src/Api/">
+    <Project Path="src/Api/SF.Auth/SF.Auth.csproj" />
+    <Project Path="src/SF.Api/SF.Api.csproj" />
+  </Folder>
+  <Folder Name="/src/BuildingBlocks/" />
+  <Folder Name="/src/Infrastructure/" />
+  <Folder Name="/src/Infrastructure/Config/" />
+  <Folder Name="/src/Infrastructure/Logging/">
+    <Project Path="src/Infrastructure/Logging/SF.Logging/SF.Logging.csproj" Id="b6e060f9-9744-4e7b-b15e-038dfcf6300e" />
+  </Folder>
+  <Folder Name="/src/Infrastructure/Messaging/" />
+  <Folder Name="/src/Infrastructure/Persistence/" />
+  <Folder Name="/src/Modules/" />
+  <Folder Name="/src/Modules/Identity/">
+    <Project Path="src/Modules/Identity/SF.Identity/SF.Identity.csproj" />
+  </Folder>
+  <Folder Name="/src/Web/">
+    <Project Path="src/Web/ClientApp/ClientApp.esproj">
+      <Build />
+      <Deploy />
+    </Project>
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/IntegrationTests/IntegrationTests.csproj" />
+    <Project Path="tests/UnitTests/UnitTests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,6 @@
+@SF.Identity_HostAddress = http://localhost:5225
+
+GET {{SF.Identity_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

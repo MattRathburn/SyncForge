@@ -1,0 +1,6 @@
+@SF.Auth_HostAddress = http://localhost:5108
+
+GET {{SF.Auth_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
